@@ -92,7 +92,15 @@
 			"lastname": "Blavy",
 			"link": "https://www.linkedin.com/in/pauline-blavy/",
 			"pic_links": ["imgs/people/Pauline.jpg"],
-			"position": "Intern",
+			"position": "PhD student",
+			"dates" : "2026-now"
+		},
+		{
+			"firstname": "Keather",
+			"lastname": "Chalu",
+			"link": "https://www.linkedin.com/in/keather-chalu-2248201b7/",
+			"pic_links": ["imgs/people/KC.png"],
+			"position": "PhD student",
 			"dates" : "2026-now"
 		},
 		{
