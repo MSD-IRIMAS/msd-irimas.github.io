@@ -90,6 +90,12 @@ a:hover {
     border-left: 6px solid var(--main-color2);
     padding-left: 10px;
 }
+.terminus-logo {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+}
 table td, table td * {
     vertical-align: top;
 }
