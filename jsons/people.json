@@ -80,14 +80,6 @@
 	],
 	"student":[
 		{
-			"firstname": "Javidan",
-			"lastname": "Abdullayev",
-			"link": "https://az.linkedin.com/in/cavidan-abdullayev-83289815b",
-			"pic_links": ["imgs/people/javidan.png"],
-			"position": "PhD student",
-			"dates" : "2023-now"
-		},
-		{
 			"firstname": "Pauline",
 			"lastname": "Blavy",
 			"link": "https://www.linkedin.com/in/pauline-blavy/",
@@ -152,6 +144,14 @@
 			"dates" : "2024-now"
 		},
 		{
+			"firstname": "Melvyn",
+			"lastname": "Pirolley",
+			"link": "https://www.linkedin.com/in/melvyn-pirolley-861b881a8/",
+			"pic_links": ["imgs/people/melvyn.jpeg"],
+			"position": "Research Engineer",
+			"dates": "2026-now"
+		},
+		{
 			"firstname": "Damien",
 			"lastname": "Porcher",
 			"link": "",
@@ -182,46 +182,6 @@
 			"pic_links": ["imgs/people/elias.jpeg"],
 			"position": "PhD student",
 			"dates" : "2026-now"
-		},
-		{
-			"firstname": "Yoan",
-			"lastname": "Lespessailles",
-			"link": "https://www.linkedin.com/in/yoan-l/",
-			"pic_links": ["imgs/people/yoan.jpeg"],
-			"position": "Intern",
-			"dates" : "2026"
-		},
-		{
-			"firstname": "Nicolò",
-			"lastname": "Gavassa",
-			"link": "#",
-			"pic_links": ["imgs/people/nicolo.jpg"],
-			"position": "Intern",
-			"dates" : "2026"
-		},
-		{
-			"firstname": "Nurlan",
-			"lastname": "Abdullazada",
-			"link": "https://www.linkedin.com/in/nurlan-abdullazada/",
-			"pic_links": ["imgs/people/nurlan.jpg"],
-			"position": "Intern",
-			"dates" : "2026"
-		},
-		{
-			"firstname": "Imen",
-			"lastname": "Benhenda",
-			"link": "#",
-			"pic_links": ["imgs/people/imen.png"],
-			"position": "Intern",
-			"dates" : "2026"
-		},
-		{
-			"firstname": "Chaymae",
-			"lastname": "Dihaji",
-			"link": "https://www.linkedin.com/in/chaymae-dihaji/",
-			"pic_links": ["imgs/people/chaymae.jpeg"],
-			"position": "Intern",
-			"dates" : "2026"
 		}
 	],
 	"postdoc":[
@@ -229,6 +189,14 @@
 	"engineer":[
 	],
 	"alumni":[
+		{
+			"firstname": "Javidan",
+			"lastname": "Abdullayev",
+			"link": "https://az.linkedin.com/in/cavidan-abdullayev-83289815b",
+			"pic_links": ["imgs/people/javidan.png"],
+			"position": "PhD student",
+			"dates" : "2023-2026"
+		},
 		{
 			"firstname": "Amina",
 			"lastname": "Ben Hamida",
